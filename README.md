@@ -215,8 +215,17 @@ npm run dev
 
 ---
 
+## Git Branching Strategy
+
+This repository maintains three primary branches:
+- `main` — Production-ready, tested releases used for deployment.
+- `features` — Integration & verification branch where completed work from `developer` is tested before merging into `main`.
+- `developer` — Active development branch for backend modules, frontend pages, and fixes.
+
+---
+
 ## Live Links & Repository
 
-- **GitHub Repository**: *Pending push to `Access-Revocation-Management-System-FSD34`*
-- **Live Backend URL (Render)**: *Pending deployment*
-- **Live Frontend URL (Vercel)**: *Pending deployment*
+- **GitHub Repository**: https://github.com/bhargaviuppu23/Access-Revocation-Management-System-FSD34
+- **Live Backend URL (Render)**: *Pending Render deployment*
+- **Live Frontend URL (Vercel)**: *Pending Vercel deployment*
