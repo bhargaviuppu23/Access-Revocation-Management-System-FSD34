@@ -227,5 +227,6 @@ This repository maintains three primary branches:
 ## Live Links & Repository
 
 - **GitHub Repository**: https://github.com/bhargaviuppu23/Access-Revocation-Management-System-FSD34
-- **Live Backend URL (Render)**: *Pending Render deployment*
-- **Live Frontend URL (Vercel)**: *Pending Vercel deployment*
+- **Live Backend URL (Render)**: https://access-revocation-management-system-fsd34.onrender.com
+- **Backend Health Check**: https://access-revocation-management-system-fsd34.onrender.com/api/health
+- **Live Frontend URL (Vercel)**: https://access-revocation-management-system-eosin.vercel.app
